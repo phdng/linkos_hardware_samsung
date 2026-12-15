@@ -14,12 +14,12 @@
  * limitations under the License.
  */
 
-package org.lineageos.dap
+package org.linkos.dap
 
 import android.content.Context
 import android.media.audiofx.AudioEffect
 
-import org.lineageos.dap.DolbyFragment.Companion.PREF_DOLBY_MODES
+import org.linkos.dap.DolbyFragment.Companion.PREF_DOLBY_MODES
 
 import java.util.UUID
 

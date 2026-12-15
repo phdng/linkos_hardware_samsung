@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package org.lineageos.dap
+package org.linkos.dap
 
 import android.os.Bundle
 

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package org.lineageos.dap
+package org.linkos.dap
 
 import android.database.Cursor
 import android.database.MatrixCursor
@@ -57,7 +57,7 @@ class DolbySearchIndexablesProvider : SearchIndexablesProvider() {
         ref[COLUMN_INDEX_XML_RES_CLASS_NAME] = null
         ref[COLUMN_INDEX_XML_RES_ICON_RESID] = sir.iconResId
         ref[COLUMN_INDEX_XML_RES_INTENT_ACTION] = "com.android.settings.action.EXTRA_SETTINGS"
-        ref[COLUMN_INDEX_XML_RES_INTENT_TARGET_PACKAGE] = "org.lineageos.dap"
+        ref[COLUMN_INDEX_XML_RES_INTENT_TARGET_PACKAGE] = "org.linkos.dap"
         ref[COLUMN_INDEX_XML_RES_INTENT_TARGET_CLASS] = sir.className
         return ref
     }

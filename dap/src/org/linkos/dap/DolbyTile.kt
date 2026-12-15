@@ -14,14 +14,14 @@
  * limitations under the License.
  */
 
-package org.lineageos.dap
+package org.linkos.dap
 
 import android.service.quicksettings.Tile
 import android.service.quicksettings.TileService
 
 import androidx.preference.PreferenceManager
 
-import org.lineageos.dap.DolbyFragment.Companion.PREF_DOLBY_ENABLE
+import org.linkos.dap.DolbyFragment.Companion.PREF_DOLBY_ENABLE
 
 class DolbyTile : TileService() {
     private var isEnabled = false

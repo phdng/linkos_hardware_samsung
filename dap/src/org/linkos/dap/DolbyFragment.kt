@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package org.lineageos.dap
+package org.linkos.dap
 
 import android.os.Bundle
 import android.widget.CompoundButton
@@ -25,7 +25,7 @@ import androidx.preference.PreferenceFragmentCompat
 import com.android.settingslib.widget.MainSwitchPreference
 import com.android.settingslib.widget.SelectorWithWidgetPreference
 
-import org.lineageos.dap.R
+import org.linkos.dap.R
 
 class DolbyFragment : PreferenceFragmentCompat(), OnCheckedChangeListener {
 

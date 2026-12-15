@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package org.lineageos.dap
+package org.linkos.dap
 
 import android.content.BroadcastReceiver
 import android.content.Context
@@ -22,8 +22,8 @@ import android.content.Intent
 
 import androidx.preference.PreferenceManager
 
-import org.lineageos.dap.DolbyFragment.Companion.PREF_DOLBY_ENABLE
-import org.lineageos.dap.DolbyFragment.Companion.PREF_DOLBY_MODES
+import org.linkos.dap.DolbyFragment.Companion.PREF_DOLBY_ENABLE
+import org.linkos.dap.DolbyFragment.Companion.PREF_DOLBY_MODES
 
 class BootCompletedReceiver : BroadcastReceiver() {
 
